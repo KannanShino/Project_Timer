@@ -1,0 +1,101 @@
+body{
+    background-color: rgb(41, 1, 66);
+    color: rgb(202, 146, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+
+}
+
+.container{
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: rgb(57, 6, 98) ;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1{
+    font-size: 2em;
+    margin-bottom: 1em;
+    font-family: Ink Free;
+}
+
+h2{
+    font-family: Ink Free;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+#countdown{
+    display: flex;
+    justify-content: space-around;
+
+}
+
+#countdown div{
+    display: flex;
+    padding: 20px;
+    background-color: rgb(41, 1, 66);
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   border-radius: 10px;
+   font-size: 25px;
+   text-align: center;
+}
+
+.progress-container{
+    background-color: rgb(41, 1, 66);
+    height: 0.8rem;
+    border-radius: 7px;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+}
+
+#progress-bar{
+    background: rgb(202, 146, 255);
+    width: 0%;
+    height: 0.8rem;
+    transition: width 1s ease-in-out;
+    border-radius: 7px;
+}
+
+#startButton{
+    color: rgb(202, 146, 255);
+    background-color: rgb(41, 1, 66);
+    border: 0cap;
+    /* box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px; */
+   border-radius: 5px;
+   height: 30px;
+   text-align: center;
+   margin-bottom: 15px;
+
+}
+
+#startDate{
+    color: rgb(202, 146, 255);
+    background-color: rgb(41, 1, 66);
+    border: 0cap;
+    border-radius: 5px;
+   height: 30px;
+   text-align: center;
+   margin-bottom: 15px;
+
+}
+
+#endDate{
+    color: rgb(202, 146, 255);
+    background-color: rgb(41, 1, 66);
+    border: 0cap;
+    border-radius: 5px;
+   height: 30px;
+   text-align: center;
+   margin-bottom: 15px;
+
+}
+.container label{
+    font-family: Ink Free;
+    font-weight: bold;
+}

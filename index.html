@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "container">
+        <!-- timer heading
+        day/min/hr/sec blocks
+        progress heading
+        progress bar -->
+        <h1>Countdown Timer</h1>
+            <label for="startDate"> Start Date: </label>
+            <input type="datetime-local" id="startDate"><br><br>
+
+            <label for="endDate"> End Date: </label>
+            <input type="datetime-local" id="endDate"><br><br>
+
+            <button id="startButton">Start Timer</button>
+
+        <div id = "countdown">
+            <div>
+                <span id = "days">00</span>
+                &nbsp;Days
+            </div>
+            <div>
+                <span id = "hours">00</span>
+                &nbsp;Hrs
+            </div>
+            <div>
+                <span id = "minutes">00</span>
+                &nbsp;Min
+            </div>
+            <div>
+                <span id = "seconds">00</span>
+                &nbsp; Sec
+            </div>
+        </div>
+        <h2>Progress:</h2>
+
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
